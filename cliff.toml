@@ -17,7 +17,7 @@ breaking_always_bump_major = false
 # shape (via `remote.github is defined`), left over from when release-plz's
 # embedded git-cliff also rendered them. It's harmless to keep.
 owner = "the-goatfish"
-repo = "tinny"
+repo = "tinny-testing"
 
 [changelog]
 # template for the changelog header

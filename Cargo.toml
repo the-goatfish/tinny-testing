@@ -1,11 +1,11 @@
 [package]
-name = "tinny"
+name = "tinny-testing"
 version = "0.0.0"
-description = "A toolkit to manage bare-metal (tin) computers."
+description = "Tinny, published only to test its release process. Use the tinny crate instead."
 edition = "2024"
 license = "MIT"
-repository = "https://github.com/the-goatfish/tinny"
-documentation = "https://docs.rs/tinny"
+repository = "https://github.com/the-goatfish/tinny-testing"
+documentation = "https://docs.rs/tinny-testing"
 homepage = "https://the-goatfish.github.io/tinny/"
 readme = "README.md"
 # keywords = []
@@ -22,6 +22,10 @@ include = [
     "src/**/*.rs",
     "build.rs",
 ]
+
+# The library keeps tinny's name, so nothing that uses it has to change.
+[lib]
+name = "tinny"
 
 [dependencies]
 clap = { version = "4", features = ["derive", "cargo", "wrap_help"] }

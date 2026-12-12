@@ -1012,7 +1012,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "tinny"
+name = "tinny-testing"
 version = "0.0.0"
 dependencies = [
  "anyhow",
